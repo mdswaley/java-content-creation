@@ -36,9 +36,9 @@ class Employee{
         return res;
     }
 
-//    @Override
-//    public int hashCode(){
-//        return 100;
-//    }
+    @Override
+    public int hashCode(){
+        return 100;
+    }
 
 }
